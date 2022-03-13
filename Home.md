@@ -1,1 +1,1 @@
-Welcome to the coinmarketcap_scrapper wiki!
+Bonvenon al la coinmarketcap_scrapper-vikio!
